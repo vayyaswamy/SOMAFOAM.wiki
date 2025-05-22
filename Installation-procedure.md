@@ -4,6 +4,22 @@ To install SOMAFoam, please ensure that you are using Ubuntu (Bionic Beaver) as 
 
 It is strongly recommended to install Ubuntu on a clean hard drive to avoid partitioning with Windows on the same drive. However, you may proceed depending on your particular usage scenario.
 
+***
+To install somaFOAM in a newer version of Ubuntu (tested in 24.04.02), first install toolbox.
+
+`sudo apt-get install podman-toolbox`
+
+After installing toolbox, create an Ubuntu 18 container. 
+
+`toolbox create --image quay.io/toolbx/ubuntu-toolbox:18.04`
+
+After creating the toolbox, access the toolbox by typing the following command. 
+
+`toolbox enter ubuntu-toolbox-18.04`
+
+After entering the container, continue the installation process as prescribed below. 
+***
+
 After installing Ubuntu, the following libraries need to be installed:
 
 `sudo apt-get install git-core build-essential binutils-dev cmake flex bear \` <br>
